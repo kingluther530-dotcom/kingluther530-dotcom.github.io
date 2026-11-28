@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="C.O.D. — Communication On Demand. An Android-first hybrid messenger designed for changing connectivity.">
+  <title>C.O.D. — Communication On Demand</title>
+  <style>
+    :root{color-scheme:dark;--bg:#080d16;--panel:#101a29;--line:#243449;--muted:#9aabc0;--text:#edf4fc;--cyan:#59d5e8;--lime:#b8ef72}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#173047 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.12em}.mark{width:38px;height:38px;border:1px solid #59d5e888;border-radius:10px;display:grid;place-items:center;color:var(--cyan);font-weight:900}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a{text-decoration:none}.hero{padding:104px 0 88px;max-width:850px}.eyebrow{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero h1{font-size:clamp(44px,8vw,82px);line-height:.99;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--cyan)}.lead{font-size:clamp(18px,2.3vw,22px);color:#b7c6d8;max-width:690px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;padding:13px 19px;border-radius:8px;text-decoration:none;font-weight:750;border:1px solid var(--line);background:#142235}.btn.primary{background:var(--cyan);color:#07121b;border-color:var(--cyan)}.status{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #b8ef7240;border-radius:999px;color:#d5f4aa;font-size:12px;font-weight:700;letter-spacing:.06em}.dot{width:7px;height:7px;background:var(--lime);border-radius:50%;box-shadow:0 0 12px var(--lime)}section{padding:54px 0;border-top:1px solid #ffffff14}h2{font-size:30px;letter-spacing:-.03em;margin:0 0 12px}.sub{color:var(--muted);max-width:700px;margin:0 0 28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#122033,#0d1623);border:1px solid var(--line);border-radius:14px;padding:23px}.num{font-size:12px;color:var(--cyan);font-weight:800;letter-spacing:.14em}.card h3{margin:12px 0 7px;font-size:19px}.card p{color:var(--muted);margin:0;font-size:14px}.notice{border:1px solid #d6a64a66;background:#33281666;border-radius:12px;padding:18px 20px;color:#e9d9b9}.notice strong{color:#ffe2a1}.links{display:flex;flex-wrap:wrap;gap:18px;color:var(--cyan)}.links a{text-decoration:none;border-bottom:1px solid #59d5e855}.footer{padding:32px 0 48px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{padding:76px 0 64px}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:12px}.navlinks a:nth-child(2){display:none}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="C.O.D. home" style="text-decoration:none"><span class="mark">C</span><span>C.O.D.</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#mission">Mission</a><a href="#network">Architecture</a><a href="#status">Project status</a><a href="https://github.com/kingluther530-dotcom">GitHub ↗</a></nav>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div class="status"><span class="dot"></span> ANDROID-FIRST · IN DEVELOPMENT</div>
+      <div class="eyebrow" style="margin-top:26px">Communication On Demand</div>
+      <h1>Stay connected.<br><span>Change the route.</span></h1>
+      <p class="lead">C.O.D. is a hybrid messaging project exploring how encrypted messages can move across internet and nearby device connections as network conditions change.</p>
+      <div class="actions"><a class="btn primary" href="https://github.com/kingluther530-dotcom">Explore the repository ↗</a><a class="btn" href="#network">How it works</a></div>
+    </div>
+    <section id="mission">
+      <div class="eyebrow">01 / Mission</div><h2>Messaging built for changing connectivity.</h2>
+      <p class="sub">The goal is a single Android messaging experience that can use an internet relay when available and, as future transport work matures, nearby device-to-device links when it is not.</p>
+      <div class="notice"><strong>Honest by design:</strong> a phone without internet cannot reach someone on the other side of the world unless a viable relay path exists. Offline reach depends on radio range and participating devices. C.O.D. does not claim global offline coverage.</div>
+    </section>
+    <section id="network">
+      <div class="eyebrow">02 / Architecture</div><h2>One app. Multiple possible routes.</h2>
+      <p class="sub">The architecture is being developed in stages. Only the encrypted internet-relay path is connected for the current Phase 1 messaging pilot.</p>
+      <div class="grid">
+        <article class="card"><div class="num">ROUTE 01</div><h3>Internet relay</h3><p>Encrypted message envelopes travel through an authenticated relay with a durable queue and delivery acknowledgements.</p></article>
+        <article class="card"><div class="num">ROUTE 02</div><h3>Nearby connections</h3><p>Bluetooth LE and Wi-Fi Direct / Wi-Fi Aware are planned for local discovery and direct encrypted transfer. End-to-end delivery is not yet complete.</p></article>
+        <article class="card"><div class="num">ROUTE 03</div><h3>Store-and-forward mesh</h3><p>A future capability to pass encrypted packets across participating devices. Multi-hop radio forwarding is not yet integrated.</p></article>
+      </div>
+    </section>
+    <section id="status">
+      <div class="eyebrow">03 / Current status</div><h2>Built in the open. Tested in CI.</h2>
+      <p class="sub">The repository contains an Android app, Signal Protocol integration, encrypted local storage, secure setup and an internet relay service. Automated Android and relay checks have passed for the latest verified runs.</p>
+      <div class="grid">
+        <article class="card"><div class="num">IMPLEMENTED</div><h3>Secure messaging foundation</h3><p>Signal-based identity and session handling, encrypted local history, authenticated relay transport and message queueing.</p></article>
+        <article class="card"><div class="num">STILL REQUIRED</div><h3>Real-world validation</h3><p>Public relay deployment, two-physical-phone interoperability, restore drills and production operational hardening.</p></article>
+        <article class="card"><div class="num">FUTURE PHASES</div><h3>Offline and rich media</h3><p>Complete Bluetooth / Wi-Fi delivery, mesh forwarding, attachments, voice and video remain future work.</p></article>
+      </div>
+      <p class="sub" style="margin-top:22px">This is a development project, not a production-ready secure messenger. Do not use the current build for confidential communications until independent security and licensing reviews and real-device tests are complete.</p>
+      <div class="links"><a href="https://github.com/kingluther530-dotcom/blob/main/docs/IMPLEMENTATION-STATUS.md">Implementation status ↗</a><a href="https://github.com/kingluther530-dotcom/blob/main/docs/PHASE-1-CLOSURE-CHECKLIST.md">Phase 1 checklist ↗</a><a href="https://github.com/kingluther530-dotcom/actions">Build and test results ↗</a></div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year">2026</span> C.O.D. — Communication On Demand</span><span>Independent project · Open development</span></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
